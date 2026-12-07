@@ -14,13 +14,13 @@
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
-    "next": "^15.5.20",
+    "next": "^15.5.29",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260705.1",
-    "@opennextjs/cloudflare": "^1.20.1",
+    "@opennextjs/cloudflare": "^1.20.20",
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20.14.0",
     "@types/react": "^18.3.3",
@@ -29,6 +29,6 @@
     "postcss": "^8.4.38",
     "tailwindcss": "^3.4.4",
     "typescript": "^5.5.3",
-    "wrangler": "^3.114.14"
+    "wrangler": "^4.171.1"
   }
 }
