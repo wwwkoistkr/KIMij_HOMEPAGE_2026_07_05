@@ -66,6 +66,9 @@ npm run preview        # OpenNext 빌드 + 로컬 Cloudflare 런타임 미리보
 > 참고: 로컬에서 `wrangler dev`(Cloudflare 런타임)를 쓰려면 Node.js 22+ 권장. 실제 배포는 Cloudflare 빌드 파이프라인에서 처리됩니다.
 
 ## 배포
+
+> 2026-12-07부터 GitHub 자동 배포 연결: `main`에 푸시하면 Cloudflare Workers Builds가
+> `npx opennextjs-cloudflare build` → `npx opennextjs-cloudflare deploy` 로 kns-global(k-globaladmin.com)에 자동 반영합니다.
 ```bash
 npm run deploy         # opennextjs-cloudflare build && deploy
 ```
