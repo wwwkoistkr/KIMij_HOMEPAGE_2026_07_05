@@ -16,7 +16,8 @@
     "bcryptjs": "^2.4.3",
     "next": "^15.5.29",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "three": "^0.149.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260705.1",
@@ -25,6 +26,7 @@
     "@types/node": "^20.14.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.149.0",
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.38",
     "tailwindcss": "^3.4.4",

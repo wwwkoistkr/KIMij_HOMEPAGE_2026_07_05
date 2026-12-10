@@ -25,6 +25,7 @@ export default function Footer({ s }: { s: Settings }) {
             <li><Link href="/notice" className="hover:text-white">공지사항</Link></li>
             <li><Link href="/blog" className="hover:text-white">블로그·자료실</Link></li>
             <li><Link href="/#contact" className="hover:text-white">상담문의</Link></li>
+            <li><Link href="/site-map" className="hover:text-white">사이트 지도</Link></li>
           </ul>
         </div>
         <div>
